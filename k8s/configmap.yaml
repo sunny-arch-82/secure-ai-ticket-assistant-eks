@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ai-ticket-config
+  namespace: ai-ticket
+data:
+  APP_NAME: secure-ai-ticket-assistant
+  AWS_REGION: us-east-1
+  DYNAMODB_TABLE: ai-ticket-history
+  BEDROCK_MODEL_ID: amazon.nova-lite-v1:0

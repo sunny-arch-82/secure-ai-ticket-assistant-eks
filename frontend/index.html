@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secure AI Ticket Assistant</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Secure AI Ticket Assistant</h1>
+        <p class="subtext">Submit a support-style issue and get an AI-generated response.</p>
+
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="general">General</option>
+          <option value="orders">Orders</option>
+          <option value="payments">Payments</option>
+          <option value="account">Account</option>
+        </select>
+
+        <label for="message">Customer Issue</label>
+        <textarea id="message" rows="6" placeholder="My order is delayed and tracking has not updated since yesterday."></textarea>
+
+        <button id="submitBtn">Submit Ticket</button>
+        <pre id="result" class="result"></pre>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
